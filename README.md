@@ -2,8 +2,6 @@
 
 **DSA II – Case Study No. 22 | Binary Trees**  
 **Language:** Python 3  
-**Student:** Satvik Pujari  
-**Roll Number:** 150096725106
 
 ## Overview
 
