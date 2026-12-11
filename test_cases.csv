@@ -1,0 +1,18 @@
+Postfix input,Purpose,Expected result,Actual result,Status
+5 3 +,Basic addition,8,8,PASS
+9 4 -,Subtraction order,5,5,PASS
+6 7 *,Multiplication,42,42,PASS
+8 2 /,Division,4,4,PASS
+5 3 + 2 *,Operator precedence example,16,16,PASS
+2 3 4 * +,Nested operators,14,14,PASS
+10 2 3 + *,Nested expression,50,50,PASS
+-5 3 +,Negative number,-2,-2,PASS
+5 -3 *,Negative operand,-15,-15,PASS
+7 2 /,Decimal answer,3.5,3.5,PASS
+0 5 +,Zero boundary,5,5,PASS
+12 3 / 2 -,Mixed operators,2,2,PASS
+5 0 /,Division by zero,None,ZeroDivisionError: Division by zero.,PASS
+5 +,Missing operand,None,ValueError: Malformed postfix: operator is missing operands.,PASS
+2 3,Extra operands,None,ValueError: Malformed postfix: extra operands.,PASS
+2 x +,Invalid token,None,ValueError: Invalid token: x,PASS
+(empty),Empty expression,None,ValueError: Expression is empty.,PASS
